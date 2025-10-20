@@ -1,0 +1,5813 @@
+{
+  "000001": {
+    "username": "vshine",
+    "email": "vshine186@gmail.com",
+    "password": "$2b$12$gHXaZcW9fguMo2L9xcOLU.CrsAVxmneiHOr1BYwpfi7oxf.uwpRZW",
+    "fullname": "Vaishnavi",
+    "created_at": "2025-10-19T17:26:48.063833",
+    "last_login": "2025-10-20T15:46:56.622793",
+    "test_progress": {
+      "java": {
+        "basic": false,
+        "intermediate": false,
+        "advanced": false
+      },
+      "python": {
+        "basic": false,
+        "intermediate": false,
+        "advanced": false
+      },
+      "cpp": {
+        "basic": false,
+        "intermediate": false,
+        "advanced": false
+      }
+    },
+    "total_tests": 21,
+    "total_score": 51,
+    "attempts": [
+      {
+        "test_type": "java",
+        "level": "basic",
+        "score": 0,
+        "total_questions": 50,
+        "percentage": 0.0,
+        "time_taken": 34,
+        "timestamp": "2025-10-20T10:17:59.114206Z",
+        "answers": {
+          "0": -1,
+          "1": -1,
+          "2": -1,
+          "3": -1,
+          "4": -1,
+          "5": -1,
+          "6": -1,
+          "7": -1,
+          "8": -1,
+          "9": -1,
+          "10": -1,
+          "11": -1,
+          "12": -1,
+          "13": -1,
+          "14": -1,
+          "15": -1,
+          "16": -1,
+          "17": -1,
+          "18": -1,
+          "19": -1,
+          "20": -1,
+          "21": -1,
+          "22": -1,
+          "23": -1,
+          "24": -1,
+          "25": -1,
+          "26": -1,
+          "27": -1,
+          "28": -1,
+          "29": -1,
+          "30": -1,
+          "31": -1,
+          "32": -1,
+          "33": -1,
+          "34": -1,
+          "35": -1,
+          "36": -1,
+          "37": -1,
+          "38": -1,
+          "39": -1,
+          "40": -1,
+          "41": -1,
+          "42": -1,
+          "43": -1,
+          "44": -1,
+          "45": -1,
+          "46": -1,
+          "47": -1,
+          "48": -1,
+          "49": -1
+        },
+        "question_meta": {
+          "0": {
+            "correctIndex": 2,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the difference between String and StringBuilder?",
+            "options": [
+              "No difference",
+              "String is mutable, StringBuilder is immutable",
+              "String is immutable, StringBuilder is mutable",
+              "Both are mutable"
+            ]
+          },
+          "1": {
+            "correctIndex": 2,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which Stream operation is terminal?",
+            "options": [
+              "map()",
+              "filter()",
+              "collect()",
+              "flatMap()"
+            ]
+          },
+          "2": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the diamond operator in Java 7+?",
+            "options": [
+              "<>",
+              "<*>",
+              "<?>",
+              "<T>"
+            ]
+          },
+          "3": {
+            "correctIndex": 3,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which pattern is used to ensure thread-safe singleton?",
+            "options": [
+              "Lazy initialization",
+              "Double-checked locking",
+              "Enum singleton",
+              "All of the above"
+            ]
+          },
+          "4": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which exception is thrown when array index is out of bounds?",
+            "options": [
+              "IndexOutOfBoundsException",
+              "ArrayIndexOutOfBoundsException",
+              "OutOfBoundsException",
+              "IndexException"
+            ]
+          },
+          "5": {
+            "correctIndex": 3,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which Java 8 feature allows functional programming?",
+            "options": [
+              "Lambda expressions",
+              "Stream API",
+              "Optional class",
+              "All of the above"
+            ]
+          },
+          "6": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which design pattern is used in Java's Calendar.getInstance()?",
+            "options": [
+              "Singleton",
+              "Factory",
+              "Observer",
+              "Strategy"
+            ]
+          },
+          "7": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is type erasure in generics?",
+            "options": [
+              "Removing generic types at runtime",
+              "Compile-time type checking",
+              "Memory optimization",
+              "Performance enhancement"
+            ]
+          },
+          "8": {
+            "correctIndex": 3,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the purpose of static keyword?",
+            "options": [
+              "Class-level members",
+              "Memory optimization",
+              "No object instance needed",
+              "All of the above"
+            ]
+          },
+          "9": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the difference between == and equals() in Java?",
+            "options": [
+              "No difference",
+              "== compares references, equals() compares content",
+              "== compares content, equals() compares references",
+              "Both compare references"
+            ]
+          },
+          "10": {
+            "correctIndex": 2,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which loop is guaranteed to execute at least once?",
+            "options": [
+              "for",
+              "while",
+              "do-while",
+              "foreach"
+            ]
+          },
+          "11": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which method is the entry point of a Java application?",
+            "options": [
+              "start()",
+              "main()",
+              "run()",
+              "execute()"
+            ]
+          },
+          "12": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the default value of boolean in Java?",
+            "options": [
+              "true",
+              "false",
+              "0",
+              "null"
+            ]
+          },
+          "13": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the diamond operator in Java 7+?",
+            "options": [
+              "<>",
+              "<*>",
+              "<?>",
+              "<T>"
+            ]
+          },
+          "14": {
+            "correctIndex": 2,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which collection class allows duplicate elements and maintains insertion order?",
+            "options": [
+              "HashSet",
+              "TreeSet",
+              "ArrayList",
+              "HashMap"
+            ]
+          },
+          "15": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the difference between abstract class and interface?",
+            "options": [
+              "No difference",
+              "Abstract class can have implementation",
+              "Interface can have implementation",
+              "Abstract class is faster"
+            ]
+          },
+          "16": {
+            "correctIndex": 2,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the superclass of all classes in Java?",
+            "options": [
+              "Super",
+              "Base",
+              "Object",
+              "Class"
+            ]
+          },
+          "17": {
+            "correctIndex": 3,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the purpose of static keyword?",
+            "options": [
+              "Class-level members",
+              "Memory optimization",
+              "No object instance needed",
+              "All of the above"
+            ]
+          },
+          "18": {
+            "correctIndex": 3,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the purpose of static keyword?",
+            "options": [
+              "Class-level members",
+              "Memory optimization",
+              "No object instance needed",
+              "All of the above"
+            ]
+          },
+          "19": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which operator is used for string concatenation?",
+            "options": [
+              "+",
+              "&",
+              "concat",
+              "append"
+            ]
+          },
+          "20": {
+            "correctIndex": 2,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the superclass of all classes in Java?",
+            "options": [
+              "Super",
+              "Base",
+              "Object",
+              "Class"
+            ]
+          },
+          "21": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the size of int data type in Java?",
+            "options": [
+              "16 bits",
+              "32 bits",
+              "64 bits",
+              "8 bits"
+            ]
+          },
+          "22": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which keyword is used to inherit a class?",
+            "options": [
+              "extends",
+              "inherits",
+              "implements",
+              "super"
+            ]
+          },
+          "23": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the ForkJoinPool used for?",
+            "options": [
+              "Database connections",
+              "Parallel processing",
+              "Network operations",
+              "File I/O"
+            ]
+          },
+          "24": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which keyword is used to inherit a class?",
+            "options": [
+              "extends",
+              "inherits",
+              "implements",
+              "super"
+            ]
+          },
+          "25": {
+            "correctIndex": 2,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which keyword is used to call parent class constructor?",
+            "options": [
+              "parent",
+              "base",
+              "super",
+              "this"
+            ]
+          },
+          "26": {
+            "correctIndex": 2,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which annotation is used to suppress compiler warnings?",
+            "options": [
+              "@Override",
+              "@Deprecated",
+              "@SuppressWarnings",
+              "@SafeVarargs"
+            ]
+          },
+          "27": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is method overloading?",
+            "options": [
+              "Same method name, different parameters",
+              "Same method name, same parameters",
+              "Different method name, same parameters",
+              "Method in different class"
+            ]
+          },
+          "28": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the diamond operator in Java 7+?",
+            "options": [
+              "<>",
+              "<*>",
+              "<?>",
+              "<T>"
+            ]
+          },
+          "29": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the diamond problem in Java?",
+            "options": [
+              "Memory leak issue",
+              "Multiple inheritance ambiguity",
+              "Generic type erasure",
+              "Deadlock scenario"
+            ]
+          },
+          "30": {
+            "correctIndex": 2,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which Stream operation is terminal?",
+            "options": [
+              "map()",
+              "filter()",
+              "collect()",
+              "flatMap()"
+            ]
+          },
+          "31": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What does JVM stand for?",
+            "options": [
+              "Java Virtual Machine",
+              "Java Variable Method",
+              "Java Version Manager",
+              "Java Visual Model"
+            ]
+          },
+          "32": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which method is the entry point of a Java application?",
+            "options": [
+              "start()",
+              "main()",
+              "run()",
+              "execute()"
+            ]
+          },
+          "33": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the ForkJoinPool used for?",
+            "options": [
+              "Database connections",
+              "Parallel processing",
+              "Network operations",
+              "File I/O"
+            ]
+          },
+          "34": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the purpose of @FunctionalInterface annotation?",
+            "options": [
+              "Performance optimization",
+              "Documentation and compile-time checking",
+              "Runtime behavior",
+              "Memory management"
+            ]
+          },
+          "35": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the happens-before relationship in Java concurrency?",
+            "options": [
+              "Method execution order",
+              "Memory visibility guarantee",
+              "Thread priority",
+              "Exception handling order"
+            ]
+          },
+          "36": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the difference between fail-fast and fail-safe iterators?",
+            "options": [
+              "Performance difference",
+              "Exception behavior during modification",
+              "Memory usage",
+              "Thread safety"
+            ]
+          },
+          "37": {
+            "correctIndex": 2,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which classloader loads the core Java classes?",
+            "options": [
+              "Application ClassLoader",
+              "Extension ClassLoader",
+              "Bootstrap ClassLoader",
+              "System ClassLoader"
+            ]
+          },
+          "38": {
+            "correctIndex": 3,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the purpose of volatile keyword?",
+            "options": [
+              "Memory barrier",
+              "Thread synchronization",
+              "Variable visibility",
+              "All of the above"
+            ]
+          },
+          "39": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which method is used to start a thread?",
+            "options": [
+              "run()",
+              "start()",
+              "execute()",
+              "begin()"
+            ]
+          },
+          "40": {
+            "correctIndex": 3,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the difference between Comparable and Comparator?",
+            "options": [
+              "No difference",
+              "Comparable is for natural ordering",
+              "Comparator is for custom ordering",
+              "Both B and C"
+            ]
+          },
+          "41": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which memory area stores object instances in JVM?",
+            "options": [
+              "Stack",
+              "Heap",
+              "Method Area",
+              "PC Register"
+            ]
+          },
+          "42": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is autoboxing in Java?",
+            "options": [
+              "Automatic memory management",
+              "Primitive to wrapper conversion",
+              "Object creation",
+              "Method invocation"
+            ]
+          },
+          "43": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which package contains the String class?",
+            "options": [
+              "java.util",
+              "java.lang",
+              "java.io",
+              "java.string"
+            ]
+          },
+          "44": {
+            "correctIndex": 2,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which concurrent collection allows null values?",
+            "options": [
+              "ConcurrentHashMap",
+              "ConcurrentLinkedQueue",
+              "CopyOnWriteArrayList",
+              "BlockingQueue"
+            ]
+          },
+          "45": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the size of int data type in Java?",
+            "options": [
+              "16 bits",
+              "32 bits",
+              "64 bits",
+              "8 bits"
+            ]
+          },
+          "46": {
+            "correctIndex": 2,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which Stream operation is terminal?",
+            "options": [
+              "map()",
+              "filter()",
+              "collect()",
+              "flatMap()"
+            ]
+          },
+          "47": {
+            "correctIndex": 3,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the purpose of volatile keyword?",
+            "options": [
+              "Memory barrier",
+              "Thread synchronization",
+              "Variable visibility",
+              "All of the above"
+            ]
+          },
+          "48": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is method overloading?",
+            "options": [
+              "Same method name, different parameters",
+              "Same method name, same parameters",
+              "Different method name, same parameters",
+              "Method in different class"
+            ]
+          },
+          "49": {
+            "correctIndex": 2,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the superclass of all classes in Java?",
+            "options": [
+              "Super",
+              "Base",
+              "Object",
+              "Class"
+            ]
+          }
+        }
+      },
+      {
+        "test_type": "java",
+        "level": "basic",
+        "score": 1,
+        "total_questions": 50,
+        "percentage": 2.0,
+        "time_taken": 19,
+        "timestamp": "2025-10-20T09:38:05.391091Z",
+        "answers": {
+          "0": {
+            "selected": 1,
+            "correct_index": 1,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the diamond problem in Java?",
+            "options": [
+              "Memory leak issue",
+              "Multiple inheritance ambiguity",
+              "Generic type erasure",
+              "Deadlock scenario"
+            ]
+          },
+          "1": -1,
+          "2": -1,
+          "3": -1,
+          "4": -1,
+          "5": -1,
+          "6": -1,
+          "7": -1,
+          "8": -1,
+          "9": -1,
+          "10": -1,
+          "11": -1,
+          "12": -1,
+          "13": -1,
+          "14": -1,
+          "15": -1,
+          "16": -1,
+          "17": -1,
+          "18": -1,
+          "19": -1,
+          "20": -1,
+          "21": -1,
+          "22": -1,
+          "23": -1,
+          "24": -1,
+          "25": -1,
+          "26": -1,
+          "27": -1,
+          "28": -1,
+          "29": -1,
+          "30": -1,
+          "31": -1,
+          "32": -1,
+          "33": -1,
+          "34": -1,
+          "35": -1,
+          "36": -1,
+          "37": -1,
+          "38": -1,
+          "39": -1,
+          "40": -1,
+          "41": -1,
+          "42": -1,
+          "43": -1,
+          "44": -1,
+          "45": -1,
+          "46": -1,
+          "47": -1,
+          "48": -1,
+          "49": -1
+        },
+        "question_meta": {
+          "0": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the diamond problem in Java?",
+            "options": [
+              "Memory leak issue",
+              "Multiple inheritance ambiguity",
+              "Generic type erasure",
+              "Deadlock scenario"
+            ]
+          },
+          "1": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which modifier makes a method accessible to subclasses?",
+            "options": [
+              "private",
+              "protected",
+              "public",
+              "default"
+            ]
+          },
+          "2": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which JVM parameter controls initial heap size?",
+            "options": [
+              "-Xms",
+              "-Xmx",
+              "-XX:NewRatio",
+              "-XX:PermSize"
+            ]
+          },
+          "3": {
+            "correctIndex": 2,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which keyword is used to call parent class constructor?",
+            "options": [
+              "parent",
+              "base",
+              "super",
+              "this"
+            ]
+          },
+          "4": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is method overloading?",
+            "options": [
+              "Same method name, different parameters",
+              "Same method name, same parameters",
+              "Different method name, same parameters",
+              "Method in different class"
+            ]
+          },
+          "5": {
+            "correctIndex": 2,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the difference between String and StringBuilder?",
+            "options": [
+              "No difference",
+              "String is mutable, StringBuilder is immutable",
+              "String is immutable, StringBuilder is mutable",
+              "Both are mutable"
+            ]
+          },
+          "6": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the happens-before relationship in Java concurrency?",
+            "options": [
+              "Method execution order",
+              "Memory visibility guarantee",
+              "Thread priority",
+              "Exception handling order"
+            ]
+          },
+          "7": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which Java feature allows a class to inherit properties from multiple interfaces?",
+            "options": [
+              "Multiple Inheritance",
+              "Interface Implementation",
+              "Abstract Classes",
+              "Polymorphism"
+            ]
+          },
+          "8": {
+            "correctIndex": 3,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the correct way to create an array in Java?",
+            "options": [
+              "int[] arr = new int[5]",
+              "int arr[] = new int[5]",
+              "int arr[5]",
+              "Both A and B"
+            ]
+          },
+          "9": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is method overloading?",
+            "options": [
+              "Same method name, different parameters",
+              "Same method name, same parameters",
+              "Different method name, same parameters",
+              "Method in different class"
+            ]
+          },
+          "10": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which keyword is used to inherit a class?",
+            "options": [
+              "extends",
+              "inherits",
+              "implements",
+              "super"
+            ]
+          },
+          "11": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the wrapper class for int?",
+            "options": [
+              "Int",
+              "Integer",
+              "Number",
+              "Primitive"
+            ]
+          },
+          "12": {
+            "correctIndex": 2,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which classloader loads the core Java classes?",
+            "options": [
+              "Application ClassLoader",
+              "Extension ClassLoader",
+              "Bootstrap ClassLoader",
+              "System ClassLoader"
+            ]
+          },
+          "13": {
+            "correctIndex": 3,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the purpose of static keyword?",
+            "options": [
+              "Class-level members",
+              "Memory optimization",
+              "No object instance needed",
+              "All of the above"
+            ]
+          },
+          "14": {
+            "correctIndex": 2,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which concurrent collection allows null values?",
+            "options": [
+              "ConcurrentHashMap",
+              "ConcurrentLinkedQueue",
+              "CopyOnWriteArrayList",
+              "BlockingQueue"
+            ]
+          },
+          "15": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which design pattern is used in Java's Calendar.getInstance()?",
+            "options": [
+              "Singleton",
+              "Factory",
+              "Observer",
+              "Strategy"
+            ]
+          },
+          "16": {
+            "correctIndex": 3,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the correct way to create an array in Java?",
+            "options": [
+              "int[] arr = new int[5]",
+              "int arr[] = new int[5]",
+              "int arr[5]",
+              "Both A and B"
+            ]
+          },
+          "17": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is used to handle exceptions in Java?",
+            "options": [
+              "try-catch",
+              "if-else",
+              "switch",
+              "loop"
+            ]
+          },
+          "18": {
+            "correctIndex": 3,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the purpose of the 'final' keyword in Java?",
+            "options": [
+              "To prevent inheritance",
+              "To prevent method overriding",
+              "To create constants",
+              "All of the above"
+            ]
+          },
+          "19": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the purpose of CountDownLatch?",
+            "options": [
+              "Counting operations",
+              "Thread synchronization",
+              "Memory counting",
+              "Performance measurement"
+            ]
+          },
+          "20": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the diamond operator in Java 7+?",
+            "options": [
+              "<>",
+              "<*>",
+              "<?>",
+              "<T>"
+            ]
+          },
+          "21": {
+            "correctIndex": 2,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which concurrent collection allows null values?",
+            "options": [
+              "ConcurrentHashMap",
+              "ConcurrentLinkedQueue",
+              "CopyOnWriteArrayList",
+              "BlockingQueue"
+            ]
+          },
+          "22": {
+            "correctIndex": 2,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the difference between String and StringBuilder?",
+            "options": [
+              "No difference",
+              "String is mutable, StringBuilder is immutable",
+              "String is immutable, StringBuilder is mutable",
+              "Both are mutable"
+            ]
+          },
+          "23": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which memory area stores object instances in JVM?",
+            "options": [
+              "Stack",
+              "Heap",
+              "Method Area",
+              "PC Register"
+            ]
+          },
+          "24": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the time complexity of HashMap.get() operation?",
+            "options": [
+              "O(1) average",
+              "O(log n)",
+              "O(n)",
+              "O(n\u00b2)"
+            ]
+          },
+          "25": {
+            "correctIndex": 3,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the purpose of volatile keyword?",
+            "options": [
+              "Memory barrier",
+              "Thread synchronization",
+              "Variable visibility",
+              "All of the above"
+            ]
+          },
+          "26": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which Java feature allows a class to inherit properties from multiple interfaces?",
+            "options": [
+              "Multiple Inheritance",
+              "Interface Implementation",
+              "Abstract Classes",
+              "Polymorphism"
+            ]
+          },
+          "27": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which design pattern is used in Java's Calendar.getInstance()?",
+            "options": [
+              "Singleton",
+              "Factory",
+              "Observer",
+              "Strategy"
+            ]
+          },
+          "28": {
+            "correctIndex": 3,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the difference between Comparable and Comparator?",
+            "options": [
+              "No difference",
+              "Comparable is for natural ordering",
+              "Comparator is for custom ordering",
+              "Both B and C"
+            ]
+          },
+          "29": {
+            "correctIndex": 2,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which keyword is used to call parent class constructor?",
+            "options": [
+              "parent",
+              "base",
+              "super",
+              "this"
+            ]
+          },
+          "30": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the file extension for Java source files?",
+            "options": [
+              ".java",
+              ".class",
+              ".jar",
+              ".jav"
+            ]
+          },
+          "31": {
+            "correctIndex": 2,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which loop is guaranteed to execute at least once?",
+            "options": [
+              "for",
+              "while",
+              "do-while",
+              "foreach"
+            ]
+          },
+          "32": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the diamond problem in Java?",
+            "options": [
+              "Memory leak issue",
+              "Multiple inheritance ambiguity",
+              "Generic type erasure",
+              "Deadlock scenario"
+            ]
+          },
+          "33": {
+            "correctIndex": 2,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which collection class allows duplicate elements and maintains insertion order?",
+            "options": [
+              "HashSet",
+              "TreeSet",
+              "ArrayList",
+              "HashMap"
+            ]
+          },
+          "34": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the diamond operator in Java 7+?",
+            "options": [
+              "<>",
+              "<*>",
+              "<?>",
+              "<T>"
+            ]
+          },
+          "35": {
+            "correctIndex": 3,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which access modifier makes a member accessible only within the same package?",
+            "options": [
+              "private",
+              "protected",
+              "public",
+              "default"
+            ]
+          },
+          "36": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the wrapper class for int?",
+            "options": [
+              "Int",
+              "Integer",
+              "Number",
+              "Primitive"
+            ]
+          },
+          "37": {
+            "correctIndex": 3,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which garbage collector is best for low-latency applications?",
+            "options": [
+              "Serial GC",
+              "Parallel GC",
+              "G1 GC",
+              "ZGC"
+            ]
+          },
+          "38": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which method is called when an object is created?",
+            "options": [
+              "constructor",
+              "initializer",
+              "builder",
+              "creator"
+            ]
+          },
+          "39": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the difference between fail-fast and fail-safe iterators?",
+            "options": [
+              "Performance difference",
+              "Exception behavior during modification",
+              "Memory usage",
+              "Thread safety"
+            ]
+          },
+          "40": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the purpose of CountDownLatch?",
+            "options": [
+              "Counting operations",
+              "Thread synchronization",
+              "Memory counting",
+              "Performance measurement"
+            ]
+          },
+          "41": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is used to handle exceptions in Java?",
+            "options": [
+              "try-catch",
+              "if-else",
+              "switch",
+              "loop"
+            ]
+          },
+          "42": {
+            "correctIndex": 2,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which collection class allows duplicate elements and maintains insertion order?",
+            "options": [
+              "HashSet",
+              "TreeSet",
+              "ArrayList",
+              "HashMap"
+            ]
+          },
+          "43": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is method overloading?",
+            "options": [
+              "Same method name, different parameters",
+              "Same method name, same parameters",
+              "Different method name, same parameters",
+              "Method in different class"
+            ]
+          },
+          "44": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which method is used to compare strings?",
+            "options": [
+              "compare()",
+              "equals()",
+              "==",
+              "match()"
+            ]
+          },
+          "45": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which exception is thrown when array index is out of bounds?",
+            "options": [
+              "IndexOutOfBoundsException",
+              "ArrayIndexOutOfBoundsException",
+              "OutOfBoundsException",
+              "IndexException"
+            ]
+          },
+          "46": {
+            "correctIndex": 3,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the correct way to create an array in Java?",
+            "options": [
+              "int[] arr = new int[5]",
+              "int arr[] = new int[5]",
+              "int arr[5]",
+              "Both A and B"
+            ]
+          },
+          "47": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is used to handle exceptions in Java?",
+            "options": [
+              "try-catch",
+              "if-else",
+              "switch",
+              "loop"
+            ]
+          },
+          "48": {
+            "correctIndex": 2,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which collection maintains elements in sorted order?",
+            "options": [
+              "HashSet",
+              "LinkedHashSet",
+              "TreeSet",
+              "ArrayList"
+            ]
+          },
+          "49": {
+            "correctIndex": 2,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which collection class allows duplicate elements and maintains insertion order?",
+            "options": [
+              "HashSet",
+              "TreeSet",
+              "ArrayList",
+              "HashMap"
+            ]
+          }
+        }
+      },
+      {
+        "test_type": "java",
+        "level": "basic",
+        "score": 0,
+        "total_questions": 50,
+        "percentage": 0.0,
+        "time_taken": 11,
+        "timestamp": "2025-10-19T20:04:43.727276Z",
+        "answers": {
+          "0": -1,
+          "1": -1,
+          "2": -1,
+          "3": -1,
+          "4": -1,
+          "5": -1,
+          "6": -1,
+          "7": -1,
+          "8": -1,
+          "9": -1,
+          "10": -1,
+          "11": -1,
+          "12": -1,
+          "13": -1,
+          "14": -1,
+          "15": -1,
+          "16": -1,
+          "17": -1,
+          "18": -1,
+          "19": -1,
+          "20": -1,
+          "21": -1,
+          "22": -1,
+          "23": -1,
+          "24": -1,
+          "25": -1,
+          "26": -1,
+          "27": -1,
+          "28": -1,
+          "29": -1,
+          "30": -1,
+          "31": -1,
+          "32": -1,
+          "33": -1,
+          "34": -1,
+          "35": -1,
+          "36": -1,
+          "37": -1,
+          "38": -1,
+          "39": -1,
+          "40": -1,
+          "41": -1,
+          "42": -1,
+          "43": -1,
+          "44": -1,
+          "45": -1,
+          "46": -1,
+          "47": -1,
+          "48": -1,
+          "49": -1
+        },
+        "question_meta": {
+          "0": {
+            "correctIndex": 2,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which classloader loads the core Java classes?",
+            "options": [
+              "Application ClassLoader",
+              "Extension ClassLoader",
+              "Bootstrap ClassLoader",
+              "System ClassLoader"
+            ]
+          },
+          "1": {
+            "correctIndex": 2,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the superclass of all classes in Java?",
+            "options": [
+              "Super",
+              "Base",
+              "Object",
+              "Class"
+            ]
+          },
+          "2": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the happens-before relationship in Java concurrency?",
+            "options": [
+              "Method execution order",
+              "Memory visibility guarantee",
+              "Thread priority",
+              "Exception handling order"
+            ]
+          },
+          "3": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the ForkJoinPool used for?",
+            "options": [
+              "Database connections",
+              "Parallel processing",
+              "Network operations",
+              "File I/O"
+            ]
+          },
+          "4": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which modifier makes a method accessible to subclasses?",
+            "options": [
+              "private",
+              "protected",
+              "public",
+              "default"
+            ]
+          },
+          "5": {
+            "correctIndex": 3,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the correct syntax for comments in Java?",
+            "options": [
+              "// comment",
+              "/* comment */",
+              "/** comment */",
+              "All of the above"
+            ]
+          },
+          "6": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the difference between abstract class and interface?",
+            "options": [
+              "No difference",
+              "Abstract class can have implementation",
+              "Interface can have implementation",
+              "Abstract class is faster"
+            ]
+          },
+          "7": {
+            "correctIndex": 2,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the difference between String and StringBuilder?",
+            "options": [
+              "No difference",
+              "String is mutable, StringBuilder is immutable",
+              "String is immutable, StringBuilder is mutable",
+              "Both are mutable"
+            ]
+          },
+          "8": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which design pattern is used in Java's Calendar.getInstance()?",
+            "options": [
+              "Singleton",
+              "Factory",
+              "Observer",
+              "Strategy"
+            ]
+          },
+          "9": {
+            "correctIndex": 3,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the difference between Comparable and Comparator?",
+            "options": [
+              "No difference",
+              "Comparable is for natural ordering",
+              "Comparator is for custom ordering",
+              "Both B and C"
+            ]
+          },
+          "10": {
+            "correctIndex": 2,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which annotation is used to suppress compiler warnings?",
+            "options": [
+              "@Override",
+              "@Deprecated",
+              "@SuppressWarnings",
+              "@SafeVarargs"
+            ]
+          },
+          "11": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the difference between abstract class and interface?",
+            "options": [
+              "No difference",
+              "Abstract class can have implementation",
+              "Interface can have implementation",
+              "Abstract class is faster"
+            ]
+          },
+          "12": {
+            "correctIndex": 2,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which annotation is used to suppress compiler warnings?",
+            "options": [
+              "@Override",
+              "@Deprecated",
+              "@SuppressWarnings",
+              "@SafeVarargs"
+            ]
+          },
+          "13": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which operator is used for string concatenation?",
+            "options": [
+              "+",
+              "&",
+              "concat",
+              "append"
+            ]
+          },
+          "14": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which Java feature allows a class to inherit properties from multiple interfaces?",
+            "options": [
+              "Multiple Inheritance",
+              "Interface Implementation",
+              "Abstract Classes",
+              "Polymorphism"
+            ]
+          },
+          "15": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is type erasure in generics?",
+            "options": [
+              "Removing generic types at runtime",
+              "Compile-time type checking",
+              "Memory optimization",
+              "Performance enhancement"
+            ]
+          },
+          "16": {
+            "correctIndex": 3,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which garbage collector is best for low-latency applications?",
+            "options": [
+              "Serial GC",
+              "Parallel GC",
+              "G1 GC",
+              "ZGC"
+            ]
+          },
+          "17": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which method is used to compare strings?",
+            "options": [
+              "compare()",
+              "equals()",
+              "==",
+              "match()"
+            ]
+          },
+          "18": {
+            "correctIndex": 3,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the purpose of the 'final' keyword in Java?",
+            "options": [
+              "To prevent inheritance",
+              "To prevent method overriding",
+              "To create constants",
+              "All of the above"
+            ]
+          },
+          "19": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which modifier makes a method accessible to subclasses?",
+            "options": [
+              "private",
+              "protected",
+              "public",
+              "default"
+            ]
+          },
+          "20": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the difference between == and equals() in Java?",
+            "options": [
+              "No difference",
+              "== compares references, equals() compares content",
+              "== compares content, equals() compares references",
+              "Both compare references"
+            ]
+          },
+          "21": {
+            "correctIndex": 3,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which garbage collector is best for low-latency applications?",
+            "options": [
+              "Serial GC",
+              "Parallel GC",
+              "G1 GC",
+              "ZGC"
+            ]
+          },
+          "22": {
+            "correctIndex": 3,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the correct syntax for comments in Java?",
+            "options": [
+              "// comment",
+              "/* comment */",
+              "/** comment */",
+              "All of the above"
+            ]
+          },
+          "23": {
+            "correctIndex": 3,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the purpose of static keyword?",
+            "options": [
+              "Class-level members",
+              "Memory optimization",
+              "No object instance needed",
+              "All of the above"
+            ]
+          },
+          "24": {
+            "correctIndex": 2,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which collection maintains elements in sorted order?",
+            "options": [
+              "HashSet",
+              "LinkedHashSet",
+              "TreeSet",
+              "ArrayList"
+            ]
+          },
+          "25": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which keyword is used to inherit a class?",
+            "options": [
+              "extends",
+              "inherits",
+              "implements",
+              "super"
+            ]
+          },
+          "26": {
+            "correctIndex": 2,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the superclass of all classes in Java?",
+            "options": [
+              "Super",
+              "Base",
+              "Object",
+              "Class"
+            ]
+          },
+          "27": {
+            "correctIndex": 2,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What happens if you don't call super() in a constructor?",
+            "options": [
+              "Compilation error",
+              "Runtime error",
+              "Default constructor is called implicitly",
+              "Nothing happens"
+            ]
+          },
+          "28": {
+            "correctIndex": 2,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which collection maintains elements in sorted order?",
+            "options": [
+              "HashSet",
+              "LinkedHashSet",
+              "TreeSet",
+              "ArrayList"
+            ]
+          },
+          "29": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which method is used to start a thread?",
+            "options": [
+              "run()",
+              "start()",
+              "execute()",
+              "begin()"
+            ]
+          },
+          "30": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which design pattern is used in Java's Calendar.getInstance()?",
+            "options": [
+              "Singleton",
+              "Factory",
+              "Observer",
+              "Strategy"
+            ]
+          },
+          "31": {
+            "correctIndex": 3,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the purpose of volatile keyword?",
+            "options": [
+              "Memory barrier",
+              "Thread synchronization",
+              "Variable visibility",
+              "All of the above"
+            ]
+          },
+          "32": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which design pattern is used in Java's Calendar.getInstance()?",
+            "options": [
+              "Singleton",
+              "Factory",
+              "Observer",
+              "Strategy"
+            ]
+          },
+          "33": {
+            "correctIndex": 3,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the correct way to create an array in Java?",
+            "options": [
+              "int[] arr = new int[5]",
+              "int arr[] = new int[5]",
+              "int arr[5]",
+              "Both A and B"
+            ]
+          },
+          "34": {
+            "correctIndex": 3,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which access modifier makes a member accessible only within the same package?",
+            "options": [
+              "private",
+              "protected",
+              "public",
+              "default"
+            ]
+          },
+          "35": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which exception is thrown when array index is out of bounds?",
+            "options": [
+              "IndexOutOfBoundsException",
+              "ArrayIndexOutOfBoundsException",
+              "OutOfBoundsException",
+              "IndexException"
+            ]
+          },
+          "36": {
+            "correctIndex": 3,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the correct way to create an array in Java?",
+            "options": [
+              "int[] arr = new int[5]",
+              "int arr[] = new int[5]",
+              "int arr[5]",
+              "Both A and B"
+            ]
+          },
+          "37": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which JVM parameter controls initial heap size?",
+            "options": [
+              "-Xms",
+              "-Xmx",
+              "-XX:NewRatio",
+              "-XX:PermSize"
+            ]
+          },
+          "38": {
+            "correctIndex": 2,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which annotation is used to suppress compiler warnings?",
+            "options": [
+              "@Override",
+              "@Deprecated",
+              "@SuppressWarnings",
+              "@SafeVarargs"
+            ]
+          },
+          "39": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is autoboxing in Java?",
+            "options": [
+              "Automatic memory management",
+              "Primitive to wrapper conversion",
+              "Object creation",
+              "Method invocation"
+            ]
+          },
+          "40": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which design pattern is used in Java's Calendar.getInstance()?",
+            "options": [
+              "Singleton",
+              "Factory",
+              "Observer",
+              "Strategy"
+            ]
+          },
+          "41": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which operator is used for string concatenation?",
+            "options": [
+              "+",
+              "&",
+              "concat",
+              "append"
+            ]
+          },
+          "42": {
+            "correctIndex": 3,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the purpose of the 'final' keyword in Java?",
+            "options": [
+              "To prevent inheritance",
+              "To prevent method overriding",
+              "To create constants",
+              "All of the above"
+            ]
+          },
+          "43": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which method is the entry point of a Java application?",
+            "options": [
+              "start()",
+              "main()",
+              "run()",
+              "execute()"
+            ]
+          },
+          "44": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the size of int data type in Java?",
+            "options": [
+              "16 bits",
+              "32 bits",
+              "64 bits",
+              "8 bits"
+            ]
+          },
+          "45": {
+            "correctIndex": 2,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which keyword is used to call parent class constructor?",
+            "options": [
+              "parent",
+              "base",
+              "super",
+              "this"
+            ]
+          },
+          "46": {
+            "correctIndex": 3,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which access modifier makes a member accessible only within the same package?",
+            "options": [
+              "private",
+              "protected",
+              "public",
+              "default"
+            ]
+          },
+          "47": {
+            "correctIndex": 2,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which classloader loads the core Java classes?",
+            "options": [
+              "Application ClassLoader",
+              "Extension ClassLoader",
+              "Bootstrap ClassLoader",
+              "System ClassLoader"
+            ]
+          },
+          "48": {
+            "correctIndex": 3,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the purpose of volatile keyword?",
+            "options": [
+              "Memory barrier",
+              "Thread synchronization",
+              "Variable visibility",
+              "All of the above"
+            ]
+          },
+          "49": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the default value of boolean in Java?",
+            "options": [
+              "true",
+              "false",
+              "0",
+              "null"
+            ]
+          }
+        }
+      },
+      {
+        "test_type": "java",
+        "level": "basic",
+        "score": 0,
+        "total_questions": 50,
+        "percentage": 0.0,
+        "time_taken": 9,
+        "timestamp": "2025-10-19T19:56:16.974146Z",
+        "answers": {
+          "0": -1,
+          "1": -1,
+          "2": -1,
+          "3": -1,
+          "4": -1,
+          "5": -1,
+          "6": -1,
+          "7": -1,
+          "8": -1,
+          "9": -1,
+          "10": -1,
+          "11": -1,
+          "12": -1,
+          "13": -1,
+          "14": -1,
+          "15": -1,
+          "16": -1,
+          "17": -1,
+          "18": -1,
+          "19": -1,
+          "20": -1,
+          "21": -1,
+          "22": -1,
+          "23": -1,
+          "24": -1,
+          "25": -1,
+          "26": -1,
+          "27": -1,
+          "28": -1,
+          "29": -1,
+          "30": -1,
+          "31": -1,
+          "32": -1,
+          "33": -1,
+          "34": -1,
+          "35": -1,
+          "36": -1,
+          "37": -1,
+          "38": -1,
+          "39": -1,
+          "40": -1,
+          "41": -1,
+          "42": -1,
+          "43": -1,
+          "44": -1,
+          "45": -1,
+          "46": -1,
+          "47": -1,
+          "48": -1,
+          "49": -1
+        },
+        "question_meta": {
+          "0": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which design pattern is used in Java's Calendar.getInstance()?",
+            "options": [
+              "Singleton",
+              "Factory",
+              "Observer",
+              "Strategy"
+            ]
+          },
+          "1": {
+            "correctIndex": 3,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which Java 8 feature allows functional programming?",
+            "options": [
+              "Lambda expressions",
+              "Stream API",
+              "Optional class",
+              "All of the above"
+            ]
+          },
+          "2": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the wrapper class for int?",
+            "options": [
+              "Int",
+              "Integer",
+              "Number",
+              "Primitive"
+            ]
+          },
+          "3": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which method is used to start a thread?",
+            "options": [
+              "run()",
+              "start()",
+              "execute()",
+              "begin()"
+            ]
+          },
+          "4": {
+            "correctIndex": 2,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the superclass of all classes in Java?",
+            "options": [
+              "Super",
+              "Base",
+              "Object",
+              "Class"
+            ]
+          },
+          "5": {
+            "correctIndex": 3,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the purpose of static keyword?",
+            "options": [
+              "Class-level members",
+              "Memory optimization",
+              "No object instance needed",
+              "All of the above"
+            ]
+          },
+          "6": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which method is used to start a thread?",
+            "options": [
+              "run()",
+              "start()",
+              "execute()",
+              "begin()"
+            ]
+          },
+          "7": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is method overloading?",
+            "options": [
+              "Same method name, different parameters",
+              "Same method name, same parameters",
+              "Different method name, same parameters",
+              "Method in different class"
+            ]
+          },
+          "8": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What does JVM stand for?",
+            "options": [
+              "Java Virtual Machine",
+              "Java Variable Method",
+              "Java Version Manager",
+              "Java Visual Model"
+            ]
+          },
+          "9": {
+            "correctIndex": 3,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which Java 8 feature allows functional programming?",
+            "options": [
+              "Lambda expressions",
+              "Stream API",
+              "Optional class",
+              "All of the above"
+            ]
+          },
+          "10": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the difference between fail-fast and fail-safe iterators?",
+            "options": [
+              "Performance difference",
+              "Exception behavior during modification",
+              "Memory usage",
+              "Thread safety"
+            ]
+          },
+          "11": {
+            "correctIndex": 3,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which access modifier makes a member accessible only within the same package?",
+            "options": [
+              "private",
+              "protected",
+              "public",
+              "default"
+            ]
+          },
+          "12": {
+            "correctIndex": 3,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which pattern is used to ensure thread-safe singleton?",
+            "options": [
+              "Lazy initialization",
+              "Double-checked locking",
+              "Enum singleton",
+              "All of the above"
+            ]
+          },
+          "13": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the difference between == and equals() in Java?",
+            "options": [
+              "No difference",
+              "== compares references, equals() compares content",
+              "== compares content, equals() compares references",
+              "Both compare references"
+            ]
+          },
+          "14": {
+            "correctIndex": 3,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which annotation enables compile-time null checking?",
+            "options": [
+              "@NonNull",
+              "@Nullable",
+              "@CheckForNull",
+              "All can be used"
+            ]
+          },
+          "15": {
+            "correctIndex": 3,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the purpose of static keyword?",
+            "options": [
+              "Class-level members",
+              "Memory optimization",
+              "No object instance needed",
+              "All of the above"
+            ]
+          },
+          "16": {
+            "correctIndex": 3,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which access modifier makes a member accessible only within the same package?",
+            "options": [
+              "private",
+              "protected",
+              "public",
+              "default"
+            ]
+          },
+          "17": {
+            "correctIndex": 2,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which keyword is used to call parent class constructor?",
+            "options": [
+              "parent",
+              "base",
+              "super",
+              "this"
+            ]
+          },
+          "18": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the difference between fail-fast and fail-safe iterators?",
+            "options": [
+              "Performance difference",
+              "Exception behavior during modification",
+              "Memory usage",
+              "Thread safety"
+            ]
+          },
+          "19": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the file extension for Java source files?",
+            "options": [
+              ".java",
+              ".class",
+              ".jar",
+              ".jav"
+            ]
+          },
+          "20": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the WeakReference used for?",
+            "options": [
+              "Garbage collection eligible references",
+              "Thread-safe references",
+              "Immutable references",
+              "Cached references"
+            ]
+          },
+          "21": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What does JVM stand for?",
+            "options": [
+              "Java Virtual Machine",
+              "Java Variable Method",
+              "Java Version Manager",
+              "Java Visual Model"
+            ]
+          },
+          "22": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the ForkJoinPool used for?",
+            "options": [
+              "Database connections",
+              "Parallel processing",
+              "Network operations",
+              "File I/O"
+            ]
+          },
+          "23": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which method is used to compare strings?",
+            "options": [
+              "compare()",
+              "equals()",
+              "==",
+              "match()"
+            ]
+          },
+          "24": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which JVM parameter controls initial heap size?",
+            "options": [
+              "-Xms",
+              "-Xmx",
+              "-XX:NewRatio",
+              "-XX:PermSize"
+            ]
+          },
+          "25": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which package contains the String class?",
+            "options": [
+              "java.util",
+              "java.lang",
+              "java.io",
+              "java.string"
+            ]
+          },
+          "26": {
+            "correctIndex": 2,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What happens if you don't call super() in a constructor?",
+            "options": [
+              "Compilation error",
+              "Runtime error",
+              "Default constructor is called implicitly",
+              "Nothing happens"
+            ]
+          },
+          "27": {
+            "correctIndex": 2,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the superclass of all classes in Java?",
+            "options": [
+              "Super",
+              "Base",
+              "Object",
+              "Class"
+            ]
+          },
+          "28": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the file extension for Java source files?",
+            "options": [
+              ".java",
+              ".class",
+              ".jar",
+              ".jav"
+            ]
+          },
+          "29": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which design pattern is used in Java's Calendar.getInstance()?",
+            "options": [
+              "Singleton",
+              "Factory",
+              "Observer",
+              "Strategy"
+            ]
+          },
+          "30": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the diamond operator in Java 7+?",
+            "options": [
+              "<>",
+              "<*>",
+              "<?>",
+              "<T>"
+            ]
+          },
+          "31": {
+            "correctIndex": 3,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the correct syntax for comments in Java?",
+            "options": [
+              "// comment",
+              "/* comment */",
+              "/** comment */",
+              "All of the above"
+            ]
+          },
+          "32": {
+            "correctIndex": 2,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which collection maintains elements in sorted order?",
+            "options": [
+              "HashSet",
+              "LinkedHashSet",
+              "TreeSet",
+              "ArrayList"
+            ]
+          },
+          "33": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the WeakReference used for?",
+            "options": [
+              "Garbage collection eligible references",
+              "Thread-safe references",
+              "Immutable references",
+              "Cached references"
+            ]
+          },
+          "34": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which keyword is used to create constants?",
+            "options": [
+              "const",
+              "final",
+              "static",
+              "readonly"
+            ]
+          },
+          "35": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What does JVM stand for?",
+            "options": [
+              "Java Virtual Machine",
+              "Java Variable Method",
+              "Java Version Manager",
+              "Java Visual Model"
+            ]
+          },
+          "36": {
+            "correctIndex": 3,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which Java 8 feature allows functional programming?",
+            "options": [
+              "Lambda expressions",
+              "Stream API",
+              "Optional class",
+              "All of the above"
+            ]
+          },
+          "37": {
+            "correctIndex": 3,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which pattern is used to ensure thread-safe singleton?",
+            "options": [
+              "Lazy initialization",
+              "Double-checked locking",
+              "Enum singleton",
+              "All of the above"
+            ]
+          },
+          "38": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which method reference syntax is correct?",
+            "options": [
+              "Class::method",
+              "Class->method",
+              "Class.method",
+              "Class#method"
+            ]
+          },
+          "39": {
+            "correctIndex": 3,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which access modifier makes a member accessible only within the same package?",
+            "options": [
+              "private",
+              "protected",
+              "public",
+              "default"
+            ]
+          },
+          "40": {
+            "correctIndex": 3,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which annotation enables compile-time null checking?",
+            "options": [
+              "@NonNull",
+              "@Nullable",
+              "@CheckForNull",
+              "All can be used"
+            ]
+          },
+          "41": {
+            "correctIndex": 2,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which loop is guaranteed to execute at least once?",
+            "options": [
+              "for",
+              "while",
+              "do-while",
+              "foreach"
+            ]
+          },
+          "42": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which method is called when an object is created?",
+            "options": [
+              "constructor",
+              "initializer",
+              "builder",
+              "creator"
+            ]
+          },
+          "43": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which Java feature allows a class to inherit properties from multiple interfaces?",
+            "options": [
+              "Multiple Inheritance",
+              "Interface Implementation",
+              "Abstract Classes",
+              "Polymorphism"
+            ]
+          },
+          "44": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which JVM parameter controls initial heap size?",
+            "options": [
+              "-Xms",
+              "-Xmx",
+              "-XX:NewRatio",
+              "-XX:PermSize"
+            ]
+          },
+          "45": {
+            "correctIndex": 2,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which collection class allows duplicate elements and maintains insertion order?",
+            "options": [
+              "HashSet",
+              "TreeSet",
+              "ArrayList",
+              "HashMap"
+            ]
+          },
+          "46": {
+            "correctIndex": 2,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which loop is guaranteed to execute at least once?",
+            "options": [
+              "for",
+              "while",
+              "do-while",
+              "foreach"
+            ]
+          },
+          "47": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the difference between abstract class and interface?",
+            "options": [
+              "No difference",
+              "Abstract class can have implementation",
+              "Interface can have implementation",
+              "Abstract class is faster"
+            ]
+          },
+          "48": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the wrapper class for int?",
+            "options": [
+              "Int",
+              "Integer",
+              "Number",
+              "Primitive"
+            ]
+          },
+          "49": {
+            "correctIndex": 3,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which pattern is used to ensure thread-safe singleton?",
+            "options": [
+              "Lazy initialization",
+              "Double-checked locking",
+              "Enum singleton",
+              "All of the above"
+            ]
+          }
+        }
+      },
+      {
+        "test_type": "python",
+        "level": "basic",
+        "score": 0,
+        "total_questions": 50,
+        "percentage": 0.0,
+        "time_taken": 22,
+        "timestamp": "2025-10-19T19:50:31.406716Z",
+        "answers": {
+          "0": -1,
+          "1": -1,
+          "2": -1,
+          "3": -1,
+          "4": -1,
+          "5": -1,
+          "6": -1,
+          "7": -1,
+          "8": -1,
+          "9": -1,
+          "10": -1,
+          "11": -1,
+          "12": -1,
+          "13": -1,
+          "14": -1,
+          "15": -1,
+          "16": -1,
+          "17": -1,
+          "18": -1,
+          "19": -1,
+          "20": -1,
+          "21": -1,
+          "22": -1,
+          "23": -1,
+          "24": -1,
+          "25": -1,
+          "26": -1,
+          "27": -1,
+          "28": -1,
+          "29": -1,
+          "30": -1,
+          "31": -1,
+          "32": -1,
+          "33": -1,
+          "34": -1,
+          "35": -1,
+          "36": -1,
+          "37": -1,
+          "38": -1,
+          "39": -1,
+          "40": -1,
+          "41": -1,
+          "42": -1,
+          "43": -1,
+          "44": -1,
+          "45": -1,
+          "46": -1,
+          "47": -1,
+          "48": -1,
+          "49": -1
+        },
+        "question_meta": {
+          "0": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which method customizes object creation?",
+            "options": [
+              "__init__",
+              "__new__",
+              "__create__",
+              "__build__"
+            ]
+          },
+          "1": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which method converts a string to lowercase?",
+            "options": [
+              "lower()",
+              "toLowerCase()",
+              "downcase()",
+              "small()"
+            ]
+          },
+          "2": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the purpose of yield keyword?",
+            "options": [
+              "Function termination",
+              "Generator creation",
+              "Exception handling",
+              "Variable assignment"
+            ]
+          },
+          "3": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the purpose of weakref module?",
+            "options": [
+              "Weak references to objects",
+              "Performance optimization",
+              "Memory management",
+              "Error handling"
+            ]
+          },
+          "4": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which method is called when an object is garbage collected?",
+            "options": [
+              "__del__",
+              "__destroy__",
+              "__finalize__",
+              "__cleanup__"
+            ]
+          },
+          "5": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the length of the string 'Hello'?",
+            "options": [
+              "4",
+              "5",
+              "6",
+              "7"
+            ]
+          },
+          "6": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is monkey patching in Python?",
+            "options": [
+              "Error handling",
+              "Dynamic modification of classes/modules",
+              "Performance optimization",
+              "Code debugging"
+            ]
+          },
+          "7": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the difference between exec() and eval()?",
+            "options": [
+              "No difference",
+              "exec() executes statements, eval() evaluates expressions",
+              "eval() executes statements, exec() evaluates expressions",
+              "Both are same"
+            ]
+          },
+          "8": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which method is called when an object is garbage collected?",
+            "options": [
+              "__del__",
+              "__destroy__",
+              "__finalize__",
+              "__cleanup__"
+            ]
+          },
+          "9": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which method creates a shallow copy of a list?",
+            "options": [
+              "copy()",
+              "clone()",
+              "duplicate()",
+              "list()"
+            ]
+          },
+          "10": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the correct way to open a file?",
+            "options": [
+              "open('file.txt')",
+              "file('file.txt')",
+              "read('file.txt')",
+              "load('file.txt')"
+            ]
+          },
+          "11": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which method is used to add an element to a list?",
+            "options": [
+              "add()",
+              "append()",
+              "insert()",
+              "push()"
+            ]
+          },
+          "12": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which method customizes object creation?",
+            "options": [
+              "__init__",
+              "__new__",
+              "__create__",
+              "__build__"
+            ]
+          },
+          "13": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the Global Interpreter Lock (GIL)?",
+            "options": [
+              "A security feature",
+              "A thread synchronization mechanism",
+              "A memory management tool",
+              "A debugging utility"
+            ]
+          },
+          "14": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which magic method implements addition operator?",
+            "options": [
+              "__add__",
+              "__plus__",
+              "__sum__",
+              "__addition__"
+            ]
+          },
+          "15": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which magic method implements addition operator?",
+            "options": [
+              "__add__",
+              "__plus__",
+              "__sum__",
+              "__addition__"
+            ]
+          },
+          "16": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the correct way to create a virtual environment in Python?",
+            "options": [
+              "python -m venv myenv",
+              "create-env myenv",
+              "python venv myenv",
+              "env create myenv"
+            ]
+          },
+          "17": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which method is used for context management?",
+            "options": [
+              "__enter__ and __exit__",
+              "__start__ and __stop__",
+              "__begin__ and __end__",
+              "__open__ and __close__"
+            ]
+          },
+          "18": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which module is used for mathematical operations?",
+            "options": [
+              "mathematics",
+              "math",
+              "calc",
+              "numbers"
+            ]
+          },
+          "19": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the difference between deepcopy and copy?",
+            "options": [
+              "No difference",
+              "deepcopy copies nested objects",
+              "copy copies nested objects",
+              "Both are same"
+            ]
+          },
+          "20": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the purpose of self parameter?",
+            "options": [
+              "Reference to current instance",
+              "Class reference",
+              "Method reference",
+              "Variable reference"
+            ]
+          },
+          "21": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which module is used for mathematical operations?",
+            "options": [
+              "mathematics",
+              "math",
+              "calc",
+              "numbers"
+            ]
+          },
+          "22": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which module is used for mathematical operations?",
+            "options": [
+              "mathematics",
+              "math",
+              "calc",
+              "numbers"
+            ]
+          },
+          "23": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which method sorts a list in place?",
+            "options": [
+              "sort()",
+              "sorted()",
+              "order()",
+              "arrange()"
+            ]
+          },
+          "24": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the purpose of functools.wraps?",
+            "options": [
+              "Function wrapping",
+              "Preserving function metadata in decorators",
+              "Performance optimization",
+              "Error handling"
+            ]
+          },
+          "25": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which module is used for mathematical operations?",
+            "options": [
+              "mathematics",
+              "math",
+              "calc",
+              "numbers"
+            ]
+          },
+          "26": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which operator is used for membership testing?",
+            "options": [
+              "in",
+              "contains",
+              "has",
+              "includes"
+            ]
+          },
+          "27": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the correct way to check if a key exists in a dictionary?",
+            "options": [
+              "key in dict",
+              "dict.hasKey(key)",
+              "dict.contains(key)",
+              "key.exists(dict)"
+            ]
+          },
+          "28": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which keyword is used to handle exceptions?",
+            "options": [
+              "catch",
+              "except",
+              "handle",
+              "error"
+            ]
+          },
+          "29": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the correct way to define a function?",
+            "options": [
+              "def function():",
+              "function def():",
+              "define function():",
+              "func function():"
+            ]
+          },
+          "30": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the purpose of **kwargs?",
+            "options": [
+              "Variable arguments",
+              "Keyword arguments",
+              "Default arguments",
+              "Optional arguments"
+            ]
+          },
+          "31": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the correct way to define a function?",
+            "options": [
+              "def function():",
+              "function def():",
+              "define function():",
+              "func function():"
+            ]
+          },
+          "32": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the correct way to create a virtual environment in Python?",
+            "options": [
+              "python -m venv myenv",
+              "create-env myenv",
+              "python venv myenv",
+              "env create myenv"
+            ]
+          },
+          "33": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which method is used for context management?",
+            "options": [
+              "__enter__ and __exit__",
+              "__start__ and __stop__",
+              "__begin__ and __end__",
+              "__open__ and __close__"
+            ]
+          },
+          "34": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the purpose of self parameter?",
+            "options": [
+              "Reference to current instance",
+              "Class reference",
+              "Method reference",
+              "Variable reference"
+            ]
+          },
+          "35": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the purpose of self parameter?",
+            "options": [
+              "Reference to current instance",
+              "Class reference",
+              "Method reference",
+              "Variable reference"
+            ]
+          },
+          "36": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the purpose of self parameter?",
+            "options": [
+              "Reference to current instance",
+              "Class reference",
+              "Method reference",
+              "Variable reference"
+            ]
+          },
+          "37": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which module is used for mathematical operations?",
+            "options": [
+              "mathematics",
+              "math",
+              "calc",
+              "numbers"
+            ]
+          },
+          "38": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the difference between exec() and eval()?",
+            "options": [
+              "No difference",
+              "exec() executes statements, eval() evaluates expressions",
+              "eval() executes statements, exec() evaluates expressions",
+              "Both are same"
+            ]
+          },
+          "39": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "How do you create a dictionary in Python?",
+            "options": [
+              "dict = {}",
+              "dict = []",
+              "dict = ()",
+              "dict = <>"
+            ]
+          },
+          "40": {
+            "correctIndex": 3,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which magic method is used for string representation?",
+            "options": [
+              "__str__",
+              "__repr__",
+              "__string__",
+              "Both A and B"
+            ]
+          },
+          "41": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which keyword is used to handle exceptions?",
+            "options": [
+              "catch",
+              "except",
+              "handle",
+              "error"
+            ]
+          },
+          "42": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which module provides date and time functionality?",
+            "options": [
+              "time",
+              "datetime",
+              "date",
+              "calendar"
+            ]
+          },
+          "43": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which module provides date and time functionality?",
+            "options": [
+              "time",
+              "datetime",
+              "date",
+              "calendar"
+            ]
+          },
+          "44": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which function converts an iterable to a list?",
+            "options": [
+              "list()",
+              "toList()",
+              "convert()",
+              "array()"
+            ]
+          },
+          "45": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which module provides abstract base classes?",
+            "options": [
+              "abc",
+              "abstract",
+              "base",
+              "interface"
+            ]
+          },
+          "46": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which module provides abstract base classes?",
+            "options": [
+              "abc",
+              "abstract",
+              "base",
+              "interface"
+            ]
+          },
+          "47": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which method is used to add an element to a list?",
+            "options": [
+              "add()",
+              "append()",
+              "insert()",
+              "push()"
+            ]
+          },
+          "48": {
+            "correctIndex": 1,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which symbol is used for comments in Python?",
+            "options": [
+              "//",
+              "#",
+              "/*",
+              "--"
+            ]
+          },
+          "49": {
+            "correctIndex": 0,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the purpose of weakref module?",
+            "options": [
+              "Weak references to objects",
+              "Performance optimization",
+              "Memory management",
+              "Error handling"
+            ]
+          }
+        }
+      },
+      {
+        "test_type": "java",
+        "level": "basic",
+        "score": 12,
+        "total_questions": 50,
+        "percentage": 24.0,
+        "time_taken": 344,
+        "timestamp": "2025-10-19T19:43:29.518629Z",
+        "answers": {
+          "0": {
+            "selected": 0,
+            "correct_index": 0,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which method is called when an object is created?",
+            "options": [
+              "constructor",
+              "initializer",
+              "builder",
+              "creator"
+            ]
+          },
+          "1": {
+            "selected": 1,
+            "correct_index": 0,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which method reference syntax is correct?",
+            "options": [
+              "Class::method",
+              "Class->method",
+              "Class.method",
+              "Class#method"
+            ]
+          },
+          "2": {
+            "selected": 0,
+            "correct_index": 0,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What does JVM stand for?",
+            "options": [
+              "Java Virtual Machine",
+              "Java Variable Method",
+              "Java Version Manager",
+              "Java Visual Model"
+            ]
+          },
+          "3": {
+            "selected": 2,
+            "correct_index": 2,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which loop is guaranteed to execute at least once?",
+            "options": [
+              "for",
+              "while",
+              "do-while",
+              "foreach"
+            ]
+          },
+          "4": {
+            "selected": 2,
+            "correct_index": 2,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which collection class allows duplicate elements and maintains insertion order?",
+            "options": [
+              "HashSet",
+              "TreeSet",
+              "ArrayList",
+              "HashMap"
+            ]
+          },
+          "5": {
+            "selected": 1,
+            "correct_index": 2,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which Stream operation is terminal?",
+            "options": [
+              "map()",
+              "filter()",
+              "collect()",
+              "flatMap()"
+            ]
+          },
+          "6": {
+            "selected": 1,
+            "correct_index": 3,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the purpose of volatile keyword?",
+            "options": [
+              "Memory barrier",
+              "Thread synchronization",
+              "Variable visibility",
+              "All of the above"
+            ]
+          },
+          "7": {
+            "selected": 1,
+            "correct_index": 2,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which collection maintains elements in sorted order?",
+            "options": [
+              "HashSet",
+              "LinkedHashSet",
+              "TreeSet",
+              "ArrayList"
+            ]
+          },
+          "8": {
+            "selected": 0,
+            "correct_index": 1,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the difference between fail-fast and fail-safe iterators?",
+            "options": [
+              "Performance difference",
+              "Exception behavior during modification",
+              "Memory usage",
+              "Thread safety"
+            ]
+          },
+          "9": {
+            "selected": 1,
+            "correct_index": 3,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which Java 8 feature allows functional programming?",
+            "options": [
+              "Lambda expressions",
+              "Stream API",
+              "Optional class",
+              "All of the above"
+            ]
+          },
+          "10": {
+            "selected": 1,
+            "correct_index": 1,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the purpose of @FunctionalInterface annotation?",
+            "options": [
+              "Performance optimization",
+              "Documentation and compile-time checking",
+              "Runtime behavior",
+              "Memory management"
+            ]
+          },
+          "11": {
+            "selected": 1,
+            "correct_index": 3,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the purpose of the 'final' keyword in Java?",
+            "options": [
+              "To prevent inheritance",
+              "To prevent method overriding",
+              "To create constants",
+              "All of the above"
+            ]
+          },
+          "12": {
+            "selected": 1,
+            "correct_index": 1,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the wrapper class for int?",
+            "options": [
+              "Int",
+              "Integer",
+              "Number",
+              "Primitive"
+            ]
+          },
+          "13": {
+            "selected": 3,
+            "correct_index": 3,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the correct way to create an array in Java?",
+            "options": [
+              "int[] arr = new int[5]",
+              "int arr[] = new int[5]",
+              "int arr[5]",
+              "Both A and B"
+            ]
+          },
+          "14": {
+            "selected": 1,
+            "correct_index": 3,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the purpose of the 'final' keyword in Java?",
+            "options": [
+              "To prevent inheritance",
+              "To prevent method overriding",
+              "To create constants",
+              "All of the above"
+            ]
+          },
+          "15": {
+            "selected": 1,
+            "correct_index": 2,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which collection class allows duplicate elements and maintains insertion order?",
+            "options": [
+              "HashSet",
+              "TreeSet",
+              "ArrayList",
+              "HashMap"
+            ]
+          },
+          "16": {
+            "selected": 1,
+            "correct_index": 3,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the correct way to create an array in Java?",
+            "options": [
+              "int[] arr = new int[5]",
+              "int arr[] = new int[5]",
+              "int arr[5]",
+              "Both A and B"
+            ]
+          },
+          "17": {
+            "selected": 2,
+            "correct_index": 2,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which keyword is used to call parent class constructor?",
+            "options": [
+              "parent",
+              "base",
+              "super",
+              "this"
+            ]
+          },
+          "18": {
+            "selected": 1,
+            "correct_index": 0,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is type erasure in generics?",
+            "options": [
+              "Removing generic types at runtime",
+              "Compile-time type checking",
+              "Memory optimization",
+              "Performance enhancement"
+            ]
+          },
+          "19": {
+            "selected": 1,
+            "correct_index": 1,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the difference between fail-fast and fail-safe iterators?",
+            "options": [
+              "Performance difference",
+              "Exception behavior during modification",
+              "Memory usage",
+              "Thread safety"
+            ]
+          },
+          "20": {
+            "selected": 3,
+            "correct_index": 2,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What happens if you don't call super() in a constructor?",
+            "options": [
+              "Compilation error",
+              "Runtime error",
+              "Default constructor is called implicitly",
+              "Nothing happens"
+            ]
+          },
+          "21": {
+            "selected": 1,
+            "correct_index": 3,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which annotation enables compile-time null checking?",
+            "options": [
+              "@NonNull",
+              "@Nullable",
+              "@CheckForNull",
+              "All can be used"
+            ]
+          },
+          "22": {
+            "selected": 3,
+            "correct_index": 0,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which method reference syntax is correct?",
+            "options": [
+              "Class::method",
+              "Class->method",
+              "Class.method",
+              "Class#method"
+            ]
+          },
+          "23": {
+            "selected": 3,
+            "correct_index": 1,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the difference between abstract class and interface?",
+            "options": [
+              "No difference",
+              "Abstract class can have implementation",
+              "Interface can have implementation",
+              "Abstract class is faster"
+            ]
+          },
+          "24": {
+            "selected": 1,
+            "correct_index": 1,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the happens-before relationship in Java concurrency?",
+            "options": [
+              "Method execution order",
+              "Memory visibility guarantee",
+              "Thread priority",
+              "Exception handling order"
+            ]
+          },
+          "25": {
+            "selected": 1,
+            "correct_index": 0,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which method is called when an object is created?",
+            "options": [
+              "constructor",
+              "initializer",
+              "builder",
+              "creator"
+            ]
+          },
+          "26": {
+            "selected": 1,
+            "correct_index": 1,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the default value of boolean in Java?",
+            "options": [
+              "true",
+              "false",
+              "0",
+              "null"
+            ]
+          },
+          "27": {
+            "selected": 1,
+            "correct_index": 1,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which method is used to compare strings?",
+            "options": [
+              "compare()",
+              "equals()",
+              "==",
+              "match()"
+            ]
+          },
+          "28": {
+            "selected": 1,
+            "correct_index": 2,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which annotation is used to suppress compiler warnings?",
+            "options": [
+              "@Override",
+              "@Deprecated",
+              "@SuppressWarnings",
+              "@SafeVarargs"
+            ]
+          },
+          "29": -1,
+          "30": -1,
+          "31": -1,
+          "32": -1,
+          "33": -1,
+          "34": -1,
+          "35": -1,
+          "36": -1,
+          "37": -1,
+          "38": -1,
+          "39": -1,
+          "40": -1,
+          "41": -1,
+          "42": -1,
+          "43": -1,
+          "44": -1,
+          "45": -1,
+          "46": -1,
+          "47": -1,
+          "48": -1,
+          "49": -1
+        },
+        "question_meta": {}
+      },
+      {
+        "test_type": "java",
+        "level": "basic",
+        "score": 8,
+        "total_questions": 50,
+        "percentage": 16.0,
+        "time_taken": 164,
+        "timestamp": "2025-10-19T19:24:23.916982Z",
+        "answers": {
+          "0": {
+            "selected": 1,
+            "correct_index": 3,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the purpose of the 'final' keyword in Java?",
+            "options": [
+              "To prevent inheritance",
+              "To prevent method overriding",
+              "To create constants",
+              "All of the above"
+            ]
+          },
+          "1": {
+            "selected": 1,
+            "correct_index": 3,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which pattern is used to ensure thread-safe singleton?",
+            "options": [
+              "Lazy initialization",
+              "Double-checked locking",
+              "Enum singleton",
+              "All of the above"
+            ]
+          },
+          "2": {
+            "selected": 1,
+            "correct_index": 1,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the difference between abstract class and interface?",
+            "options": [
+              "No difference",
+              "Abstract class can have implementation",
+              "Interface can have implementation",
+              "Abstract class is faster"
+            ]
+          },
+          "3": {
+            "selected": 1,
+            "correct_index": 1,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which method is used to compare strings?",
+            "options": [
+              "compare()",
+              "equals()",
+              "==",
+              "match()"
+            ]
+          },
+          "4": {
+            "selected": 1,
+            "correct_index": 1,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which design pattern is used in Java's Calendar.getInstance()?",
+            "options": [
+              "Singleton",
+              "Factory",
+              "Observer",
+              "Strategy"
+            ]
+          },
+          "5": {
+            "selected": 3,
+            "correct_index": 1,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which package contains the String class?",
+            "options": [
+              "java.util",
+              "java.lang",
+              "java.io",
+              "java.string"
+            ]
+          },
+          "6": {
+            "selected": 3,
+            "correct_index": 3,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the correct way to create an array in Java?",
+            "options": [
+              "int[] arr = new int[5]",
+              "int arr[] = new int[5]",
+              "int arr[5]",
+              "Both A and B"
+            ]
+          },
+          "7": {
+            "selected": 1,
+            "correct_index": 2,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which collection class allows duplicate elements and maintains insertion order?",
+            "options": [
+              "HashSet",
+              "TreeSet",
+              "ArrayList",
+              "HashMap"
+            ]
+          },
+          "8": {
+            "selected": 3,
+            "correct_index": 0,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What does JVM stand for?",
+            "options": [
+              "Java Virtual Machine",
+              "Java Variable Method",
+              "Java Version Manager",
+              "Java Visual Model"
+            ]
+          },
+          "9": {
+            "selected": 3,
+            "correct_index": 1,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the difference between == and equals() in Java?",
+            "options": [
+              "No difference",
+              "== compares references, equals() compares content",
+              "== compares content, equals() compares references",
+              "Both compare references"
+            ]
+          },
+          "10": {
+            "selected": 1,
+            "correct_index": 1,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the purpose of CountDownLatch?",
+            "options": [
+              "Counting operations",
+              "Thread synchronization",
+              "Memory counting",
+              "Performance measurement"
+            ]
+          },
+          "11": {
+            "selected": 1,
+            "correct_index": 1,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the purpose of @FunctionalInterface annotation?",
+            "options": [
+              "Performance optimization",
+              "Documentation and compile-time checking",
+              "Runtime behavior",
+              "Memory management"
+            ]
+          },
+          "12": {
+            "selected": 1,
+            "correct_index": 0,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the time complexity of HashMap.get() operation?",
+            "options": [
+              "O(1) average",
+              "O(log n)",
+              "O(n)",
+              "O(n\u00b2)"
+            ]
+          },
+          "13": {
+            "selected": 1,
+            "correct_index": 1,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which method is the entry point of a Java application?",
+            "options": [
+              "start()",
+              "main()",
+              "run()",
+              "execute()"
+            ]
+          },
+          "14": {
+            "selected": 1,
+            "correct_index": 1,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the purpose of @FunctionalInterface annotation?",
+            "options": [
+              "Performance optimization",
+              "Documentation and compile-time checking",
+              "Runtime behavior",
+              "Memory management"
+            ]
+          },
+          "15": {
+            "selected": 3,
+            "correct_index": 1,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which design pattern is used in Java's Calendar.getInstance()?",
+            "options": [
+              "Singleton",
+              "Factory",
+              "Observer",
+              "Strategy"
+            ]
+          },
+          "16": -1,
+          "17": -1,
+          "18": -1,
+          "19": -1,
+          "20": -1,
+          "21": -1,
+          "22": -1,
+          "23": -1,
+          "24": -1,
+          "25": -1,
+          "26": -1,
+          "27": -1,
+          "28": -1,
+          "29": -1,
+          "30": -1,
+          "31": -1,
+          "32": -1,
+          "33": -1,
+          "34": -1,
+          "35": -1,
+          "36": -1,
+          "37": -1,
+          "38": -1,
+          "39": -1,
+          "40": -1,
+          "41": -1,
+          "42": -1,
+          "43": -1,
+          "44": -1,
+          "45": -1,
+          "46": -1,
+          "47": -1,
+          "48": -1,
+          "49": -1
+        }
+      },
+      {
+        "test_type": "java",
+        "level": "basic",
+        "score": 1,
+        "total_questions": 50,
+        "percentage": 2.0,
+        "time_taken": 31,
+        "timestamp": "2025-10-19T19:15:53.616095Z",
+        "answers": {
+          "0": {
+            "selected": 1,
+            "correct_index": 1,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the difference between fail-fast and fail-safe iterators?",
+            "options": [
+              "Performance difference",
+              "Exception behavior during modification",
+              "Memory usage",
+              "Thread safety"
+            ]
+          },
+          "1": {
+            "selected": 3,
+            "correct_index": 2,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the difference between String and StringBuilder?",
+            "options": [
+              "No difference",
+              "String is mutable, StringBuilder is immutable",
+              "String is immutable, StringBuilder is mutable",
+              "Both are mutable"
+            ]
+          },
+          "2": {
+            "selected": 1,
+            "correct_index": 3,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which access modifier makes a member accessible only within the same package?",
+            "options": [
+              "private",
+              "protected",
+              "public",
+              "default"
+            ]
+          },
+          "3": -1,
+          "4": -1,
+          "5": -1,
+          "6": -1,
+          "7": -1,
+          "8": -1,
+          "9": -1,
+          "10": -1,
+          "11": -1,
+          "12": -1,
+          "13": -1,
+          "14": -1,
+          "15": -1,
+          "16": -1,
+          "17": -1,
+          "18": -1,
+          "19": -1,
+          "20": -1,
+          "21": -1,
+          "22": -1,
+          "23": -1,
+          "24": -1,
+          "25": -1,
+          "26": -1,
+          "27": -1,
+          "28": -1,
+          "29": -1,
+          "30": -1,
+          "31": -1,
+          "32": -1,
+          "33": -1,
+          "34": -1,
+          "35": -1,
+          "36": -1,
+          "37": -1,
+          "38": -1,
+          "39": -1,
+          "40": -1,
+          "41": -1,
+          "42": -1,
+          "43": -1,
+          "44": -1,
+          "45": -1,
+          "46": -1,
+          "47": -1,
+          "48": -1,
+          "49": -1
+        }
+      },
+      {
+        "test_type": "java",
+        "level": "basic",
+        "score": 1,
+        "total_questions": 50,
+        "percentage": 2.0,
+        "time_taken": 39,
+        "timestamp": "2025-10-19T19:12:17.019905Z",
+        "answers": {
+          "0": -1,
+          "1": {
+            "selected": 1,
+            "correct_index": 1,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which exception is thrown when array index is out of bounds?",
+            "options": [
+              "IndexOutOfBoundsException",
+              "ArrayIndexOutOfBoundsException",
+              "OutOfBoundsException",
+              "IndexException"
+            ]
+          },
+          "2": {
+            "selected": 3,
+            "correct_index": 2,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the superclass of all classes in Java?",
+            "options": [
+              "Super",
+              "Base",
+              "Object",
+              "Class"
+            ]
+          },
+          "3": {
+            "selected": 1,
+            "correct_index": 2,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which annotation is used to suppress compiler warnings?",
+            "options": [
+              "@Override",
+              "@Deprecated",
+              "@SuppressWarnings",
+              "@SafeVarargs"
+            ]
+          },
+          "4": -1,
+          "5": -1,
+          "6": -1,
+          "7": -1,
+          "8": -1,
+          "9": -1,
+          "10": -1,
+          "11": -1,
+          "12": -1,
+          "13": -1,
+          "14": -1,
+          "15": -1,
+          "16": -1,
+          "17": -1,
+          "18": -1,
+          "19": -1,
+          "20": -1,
+          "21": -1,
+          "22": -1,
+          "23": -1,
+          "24": -1,
+          "25": -1,
+          "26": -1,
+          "27": -1,
+          "28": -1,
+          "29": -1,
+          "30": -1,
+          "31": -1,
+          "32": -1,
+          "33": -1,
+          "34": -1,
+          "35": -1,
+          "36": -1,
+          "37": -1,
+          "38": -1,
+          "39": -1,
+          "40": -1,
+          "41": -1,
+          "42": -1,
+          "43": -1,
+          "44": -1,
+          "45": -1,
+          "46": -1,
+          "47": -1,
+          "48": -1,
+          "49": -1
+        }
+      },
+      {
+        "test_type": "java",
+        "level": "basic",
+        "score": 1,
+        "total_questions": 50,
+        "percentage": 2.0,
+        "time_taken": 42,
+        "timestamp": "2025-10-19T18:57:03.596781Z",
+        "answers": {
+          "0": {
+            "selected": 1,
+            "correct_index": 1,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the purpose of @FunctionalInterface annotation?",
+            "options": [
+              "Performance optimization",
+              "Documentation and compile-time checking",
+              "Runtime behavior",
+              "Memory management"
+            ]
+          },
+          "1": {
+            "selected": 1,
+            "correct_index": 3,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which garbage collector is best for low-latency applications?",
+            "options": [
+              "Serial GC",
+              "Parallel GC",
+              "G1 GC",
+              "ZGC"
+            ]
+          },
+          "2": {
+            "selected": 1,
+            "correct_index": 2,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the superclass of all classes in Java?",
+            "options": [
+              "Super",
+              "Base",
+              "Object",
+              "Class"
+            ]
+          },
+          "3": -1,
+          "4": -1,
+          "5": -1,
+          "6": -1,
+          "7": -1,
+          "8": -1,
+          "9": -1,
+          "10": -1,
+          "11": -1,
+          "12": -1,
+          "13": -1,
+          "14": -1,
+          "15": -1,
+          "16": -1,
+          "17": -1,
+          "18": -1,
+          "19": -1,
+          "20": -1,
+          "21": -1,
+          "22": -1,
+          "23": -1,
+          "24": -1,
+          "25": -1,
+          "26": -1,
+          "27": -1,
+          "28": -1,
+          "29": -1,
+          "30": -1,
+          "31": -1,
+          "32": -1,
+          "33": -1,
+          "34": -1,
+          "35": -1,
+          "36": -1,
+          "37": -1,
+          "38": -1,
+          "39": -1,
+          "40": -1,
+          "41": -1,
+          "42": -1,
+          "43": -1,
+          "44": -1,
+          "45": -1,
+          "46": -1,
+          "47": -1,
+          "48": -1,
+          "49": -1
+        }
+      },
+      {
+        "test_type": "java",
+        "level": "basic",
+        "score": 1,
+        "total_questions": 50,
+        "percentage": 2.0,
+        "time_taken": 21,
+        "timestamp": "2025-10-19T18:55:29.301152Z",
+        "answers": {
+          "0": {
+            "selected": 0,
+            "correct_index": 1,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which keyword is used to create constants?",
+            "options": [
+              "const",
+              "final",
+              "static",
+              "readonly"
+            ]
+          },
+          "1": {
+            "selected": 3,
+            "correct_index": 0,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is method overloading?",
+            "options": [
+              "Same method name, different parameters",
+              "Same method name, same parameters",
+              "Different method name, same parameters",
+              "Method in different class"
+            ]
+          },
+          "2": {
+            "selected": 3,
+            "correct_index": 3,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which Java 8 feature allows functional programming?",
+            "options": [
+              "Lambda expressions",
+              "Stream API",
+              "Optional class",
+              "All of the above"
+            ]
+          },
+          "3": {
+            "selected": 1,
+            "correct_index": 2,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the difference between String and StringBuilder?",
+            "options": [
+              "No difference",
+              "String is mutable, StringBuilder is immutable",
+              "String is immutable, StringBuilder is mutable",
+              "Both are mutable"
+            ]
+          },
+          "4": -1,
+          "5": -1,
+          "6": -1,
+          "7": -1,
+          "8": -1,
+          "9": -1,
+          "10": -1,
+          "11": -1,
+          "12": -1,
+          "13": -1,
+          "14": -1,
+          "15": -1,
+          "16": -1,
+          "17": -1,
+          "18": -1,
+          "19": -1,
+          "20": -1,
+          "21": -1,
+          "22": -1,
+          "23": -1,
+          "24": -1,
+          "25": -1,
+          "26": -1,
+          "27": -1,
+          "28": -1,
+          "29": -1,
+          "30": -1,
+          "31": -1,
+          "32": -1,
+          "33": -1,
+          "34": -1,
+          "35": -1,
+          "36": -1,
+          "37": -1,
+          "38": -1,
+          "39": -1,
+          "40": -1,
+          "41": -1,
+          "42": -1,
+          "43": -1,
+          "44": -1,
+          "45": -1,
+          "46": -1,
+          "47": -1,
+          "48": -1,
+          "49": -1
+        }
+      },
+      {
+        "test_type": "java",
+        "level": "basic",
+        "score": 3,
+        "total_questions": 50,
+        "percentage": 6.0,
+        "time_taken": 38,
+        "timestamp": "2025-10-19T18:07:17.042361Z",
+        "answers": {
+          "0": {
+            "selected": 1,
+            "correct_index": 1,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which memory area stores object instances in JVM?",
+            "options": [
+              "Stack",
+              "Heap",
+              "Method Area",
+              "PC Register"
+            ]
+          },
+          "1": {
+            "selected": 1,
+            "correct_index": 3,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the difference between Comparable and Comparator?",
+            "options": [
+              "No difference",
+              "Comparable is for natural ordering",
+              "Comparator is for custom ordering",
+              "Both B and C"
+            ]
+          },
+          "2": {
+            "selected": 1,
+            "correct_index": 2,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which classloader loads the core Java classes?",
+            "options": [
+              "Application ClassLoader",
+              "Extension ClassLoader",
+              "Bootstrap ClassLoader",
+              "System ClassLoader"
+            ]
+          },
+          "3": {
+            "selected": 3,
+            "correct_index": 1,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which method is used to compare strings?",
+            "options": [
+              "compare()",
+              "equals()",
+              "==",
+              "match()"
+            ]
+          },
+          "4": {
+            "selected": 3,
+            "correct_index": 3,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which access modifier makes a member accessible only within the same package?",
+            "options": [
+              "private",
+              "protected",
+              "public",
+              "default"
+            ]
+          },
+          "5": {
+            "selected": 1,
+            "correct_index": 1,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the size of int data type in Java?",
+            "options": [
+              "16 bits",
+              "32 bits",
+              "64 bits",
+              "8 bits"
+            ]
+          },
+          "6": -1,
+          "7": -1,
+          "8": -1,
+          "9": -1,
+          "10": -1,
+          "11": -1,
+          "12": -1,
+          "13": -1,
+          "14": -1,
+          "15": -1,
+          "16": -1,
+          "17": -1,
+          "18": -1,
+          "19": -1,
+          "20": -1,
+          "21": -1,
+          "22": -1,
+          "23": -1,
+          "24": -1,
+          "25": -1,
+          "26": -1,
+          "27": -1,
+          "28": -1,
+          "29": -1,
+          "30": -1,
+          "31": -1,
+          "32": -1,
+          "33": -1,
+          "34": -1,
+          "35": -1,
+          "36": -1,
+          "37": -1,
+          "38": -1,
+          "39": -1,
+          "40": -1,
+          "41": -1,
+          "42": -1,
+          "43": -1,
+          "44": -1,
+          "45": -1,
+          "46": -1,
+          "47": -1,
+          "48": -1,
+          "49": -1
+        }
+      },
+      {
+        "test_type": "java",
+        "level": "basic",
+        "score": 2,
+        "total_questions": 50,
+        "percentage": 4.0,
+        "time_taken": 22,
+        "timestamp": "2025-10-19T17:38:03.416873Z",
+        "answers": {
+          "0": {
+            "selected": 0,
+            "correct_index": 0,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the time complexity of HashMap.get() operation?",
+            "options": [
+              "O(1) average",
+              "O(log n)",
+              "O(n)",
+              "O(n\u00b2)"
+            ]
+          },
+          "1": {
+            "selected": 3,
+            "correct_index": 1,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the difference between abstract class and interface?",
+            "options": [
+              "No difference",
+              "Abstract class can have implementation",
+              "Interface can have implementation",
+              "Abstract class is faster"
+            ]
+          },
+          "2": {
+            "selected": 2,
+            "correct_index": 2,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "Which Stream operation is terminal?",
+            "options": [
+              "map()",
+              "filter()",
+              "collect()",
+              "flatMap()"
+            ]
+          },
+          "3": {
+            "selected": 3,
+            "correct_index": 1,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the difference between fail-fast and fail-safe iterators?",
+            "options": [
+              "Performance difference",
+              "Exception behavior during modification",
+              "Memory usage",
+              "Thread safety"
+            ]
+          },
+          "4": -1,
+          "5": -1,
+          "6": -1,
+          "7": -1,
+          "8": -1,
+          "9": -1,
+          "10": -1,
+          "11": -1,
+          "12": -1,
+          "13": -1,
+          "14": -1,
+          "15": -1,
+          "16": -1,
+          "17": -1,
+          "18": -1,
+          "19": -1,
+          "20": -1,
+          "21": -1,
+          "22": -1,
+          "23": -1,
+          "24": -1,
+          "25": -1,
+          "26": -1,
+          "27": -1,
+          "28": -1,
+          "29": -1,
+          "30": -1,
+          "31": -1,
+          "32": -1,
+          "33": -1,
+          "34": -1,
+          "35": -1,
+          "36": -1,
+          "37": -1,
+          "38": -1,
+          "39": -1,
+          "40": -1,
+          "41": -1,
+          "42": -1,
+          "43": -1,
+          "44": -1,
+          "45": -1,
+          "46": -1,
+          "47": -1,
+          "48": -1,
+          "49": -1
+        }
+      },
+      {
+        "test_type": "java",
+        "level": "basic",
+        "score": 2,
+        "total_questions": 50,
+        "percentage": 4.0,
+        "time_taken": 13,
+        "timestamp": "2025-10-19T17:35:10.047210Z",
+        "answers": {
+          "0": {
+            "selected": 1,
+            "correct_index": 1,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is the difference between == and equals() in Java?",
+            "options": [
+              "No difference",
+              "== compares references, equals() compares content",
+              "== compares content, equals() compares references",
+              "Both compare references"
+            ]
+          },
+          "1": {
+            "selected": 0,
+            "correct_index": 0,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic",
+            "question": "What is type erasure in generics?",
+            "options": [
+              "Removing generic types at runtime",
+              "Compile-time type checking",
+              "Memory optimization",
+              "Performance enhancement"
+            ]
+          },
+          "2": -1,
+          "3": -1,
+          "4": -1,
+          "5": -1,
+          "6": -1,
+          "7": -1,
+          "8": -1,
+          "9": -1,
+          "10": -1,
+          "11": -1,
+          "12": -1,
+          "13": -1,
+          "14": -1,
+          "15": -1,
+          "16": -1,
+          "17": -1,
+          "18": -1,
+          "19": -1,
+          "20": -1,
+          "21": -1,
+          "22": -1,
+          "23": -1,
+          "24": -1,
+          "25": -1,
+          "26": -1,
+          "27": -1,
+          "28": -1,
+          "29": -1,
+          "30": -1,
+          "31": -1,
+          "32": -1,
+          "33": -1,
+          "34": -1,
+          "35": -1,
+          "36": -1,
+          "37": -1,
+          "38": -1,
+          "39": -1,
+          "40": -1,
+          "41": -1,
+          "42": -1,
+          "43": -1,
+          "44": -1,
+          "45": -1,
+          "46": -1,
+          "47": -1,
+          "48": -1,
+          "49": -1
+        }
+      },
+      {
+        "test_type": "java",
+        "level": "basic",
+        "score": 0,
+        "total_questions": 50,
+        "percentage": 0.0,
+        "time_taken": 11,
+        "timestamp": "2025-10-19T17:24:01.579335Z",
+        "answers": {
+          "0": -1,
+          "1": -1,
+          "2": -1,
+          "3": -1,
+          "4": -1,
+          "5": -1,
+          "6": -1,
+          "7": -1,
+          "8": -1,
+          "9": -1,
+          "10": -1,
+          "11": -1,
+          "12": -1,
+          "13": -1,
+          "14": -1,
+          "15": -1,
+          "16": -1,
+          "17": -1,
+          "18": -1,
+          "19": -1,
+          "20": -1,
+          "21": -1,
+          "22": -1,
+          "23": -1,
+          "24": -1,
+          "25": -1,
+          "26": -1,
+          "27": -1,
+          "28": -1,
+          "29": -1,
+          "30": -1,
+          "31": -1,
+          "32": -1,
+          "33": -1,
+          "34": -1,
+          "35": -1,
+          "36": -1,
+          "37": -1,
+          "38": -1,
+          "39": -1,
+          "40": -1,
+          "41": -1,
+          "42": -1,
+          "43": -1,
+          "44": -1,
+          "45": -1,
+          "46": -1,
+          "47": -1,
+          "48": -1,
+          "49": -1
+        }
+      },
+      {
+        "test_type": "java",
+        "level": "basic",
+        "score": 12,
+        "total_questions": 50,
+        "percentage": 24.0,
+        "time_taken": 210,
+        "timestamp": "2025-10-19T17:06:52.735604Z",
+        "answers": {
+          "0": {
+            "selected": 0,
+            "correct_index": 1,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "1": {
+            "selected": 3,
+            "correct_index": 0,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "2": {
+            "selected": 0,
+            "correct_index": 1,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "3": {
+            "selected": 2,
+            "correct_index": 2,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "4": {
+            "selected": 3,
+            "correct_index": 0,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "5": {
+            "selected": 2,
+            "correct_index": 1,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "6": {
+            "selected": 3,
+            "correct_index": 2,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "7": {
+            "selected": 1,
+            "correct_index": 1,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "8": {
+            "selected": 0,
+            "correct_index": 2,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "9": {
+            "selected": 0,
+            "correct_index": 1,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "10": {
+            "selected": 2,
+            "correct_index": 2,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "11": {
+            "selected": 3,
+            "correct_index": 0,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "12": {
+            "selected": 2,
+            "correct_index": 1,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "13": {
+            "selected": 0,
+            "correct_index": 0,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "14": {
+            "selected": 0,
+            "correct_index": 1,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "15": {
+            "selected": 3,
+            "correct_index": 2,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "16": {
+            "selected": 2,
+            "correct_index": 0,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "17": {
+            "selected": 3,
+            "correct_index": 1,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "18": {
+            "selected": 2,
+            "correct_index": 3,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "19": {
+            "selected": 1,
+            "correct_index": 0,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "20": {
+            "selected": 1,
+            "correct_index": 1,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "21": {
+            "selected": 1,
+            "correct_index": 2,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "22": {
+            "selected": 0,
+            "correct_index": 2,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "23": {
+            "selected": 2,
+            "correct_index": 3,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "24": {
+            "selected": 3,
+            "correct_index": 0,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "25": {
+            "selected": 0,
+            "correct_index": 0,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "26": {
+            "selected": 1,
+            "correct_index": 0,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "27": {
+            "selected": 2,
+            "correct_index": 3,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "28": {
+            "selected": 0,
+            "correct_index": 0,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "29": {
+            "selected": 3,
+            "correct_index": 1,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "30": {
+            "selected": 1,
+            "correct_index": 1,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "31": {
+            "selected": 0,
+            "correct_index": 1,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "32": {
+            "selected": 3,
+            "correct_index": 0,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "33": {
+            "selected": 0,
+            "correct_index": 1,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "34": {
+            "selected": 0,
+            "correct_index": 0,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "35": {
+            "selected": 2,
+            "correct_index": 1,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "36": {
+            "selected": 2,
+            "correct_index": 2,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "37": {
+            "selected": 1,
+            "correct_index": 2,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "38": {
+            "selected": 2,
+            "correct_index": 3,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "39": {
+            "selected": 1,
+            "correct_index": 0,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "40": {
+            "selected": 2,
+            "correct_index": 1,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "41": {
+            "selected": 3,
+            "correct_index": 0,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "42": {
+            "selected": 1,
+            "correct_index": 0,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "43": {
+            "selected": 2,
+            "correct_index": 0,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "44": {
+            "selected": 3,
+            "correct_index": 3,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "45": {
+            "selected": 1,
+            "correct_index": 3,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "46": {
+            "selected": 0,
+            "correct_index": 3,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "47": {
+            "selected": 3,
+            "correct_index": 3,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "48": {
+            "selected": 2,
+            "correct_index": 0,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          }
+        }
+      },
+      {
+        "test_type": "java",
+        "level": "basic",
+        "score": 0,
+        "total_questions": 50,
+        "percentage": 0.0,
+        "time_taken": 17,
+        "timestamp": "2025-10-19T16:08:27.716426Z",
+        "answers": {
+          "0": {
+            "selected": 3,
+            "correct_index": 0,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "1": {
+            "selected": 0,
+            "correct_index": 1,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "2": -1,
+          "3": -1,
+          "4": -1,
+          "5": -1,
+          "6": -1,
+          "7": -1,
+          "8": -1,
+          "9": -1,
+          "10": -1,
+          "11": -1,
+          "12": -1,
+          "13": -1,
+          "14": -1,
+          "15": -1,
+          "16": -1,
+          "17": -1,
+          "18": -1,
+          "19": -1,
+          "20": -1,
+          "21": -1,
+          "22": -1,
+          "23": -1,
+          "24": -1,
+          "25": -1,
+          "26": -1,
+          "27": -1,
+          "28": -1,
+          "29": -1,
+          "30": -1,
+          "31": -1,
+          "32": -1,
+          "33": -1,
+          "34": -1,
+          "35": -1,
+          "36": -1,
+          "37": -1,
+          "38": -1,
+          "39": -1,
+          "40": -1,
+          "41": -1,
+          "42": -1,
+          "43": -1,
+          "44": -1,
+          "45": -1,
+          "46": -1,
+          "47": -1,
+          "48": -1,
+          "49": -1
+        }
+      },
+      {
+        "test_type": "java",
+        "level": "basic",
+        "score": 1,
+        "total_questions": 50,
+        "percentage": 2.0,
+        "time_taken": 13,
+        "timestamp": "2025-10-19T14:11:10.387790Z",
+        "answers": {
+          "0": {
+            "selected": 0,
+            "correct_index": 0,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "1": {
+            "selected": 3,
+            "correct_index": 1,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "2": {
+            "selected": 2,
+            "correct_index": 3,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "3": -1,
+          "4": -1,
+          "5": -1,
+          "6": -1,
+          "7": -1,
+          "8": -1,
+          "9": -1,
+          "10": -1,
+          "11": -1,
+          "12": -1,
+          "13": -1,
+          "14": -1,
+          "15": -1,
+          "16": -1,
+          "17": -1,
+          "18": -1,
+          "19": -1,
+          "20": -1,
+          "21": -1,
+          "22": -1,
+          "23": -1,
+          "24": -1,
+          "25": -1,
+          "26": -1,
+          "27": -1,
+          "28": -1,
+          "29": -1,
+          "30": -1,
+          "31": -1,
+          "32": -1,
+          "33": -1,
+          "34": -1,
+          "35": -1,
+          "36": -1,
+          "37": -1,
+          "38": -1,
+          "39": -1,
+          "40": -1,
+          "41": -1,
+          "42": -1,
+          "43": -1,
+          "44": -1,
+          "45": -1,
+          "46": -1,
+          "47": -1,
+          "48": -1,
+          "49": -1
+        }
+      },
+      {
+        "test_type": "java",
+        "level": "basic",
+        "score": 4,
+        "total_questions": 50,
+        "percentage": 8.0,
+        "time_taken": 60,
+        "timestamp": "2025-10-19T13:10:09.434420Z",
+        "answers": {
+          "0": {
+            "selected": 0,
+            "correct_index": 2,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "1": {
+            "selected": 1,
+            "correct_index": 0,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "2": {
+            "selected": 0,
+            "correct_index": 3,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "3": {
+            "selected": 3,
+            "correct_index": 1,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "4": {
+            "selected": 0,
+            "correct_index": 1,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "5": {
+            "selected": 1,
+            "correct_index": 0,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "6": {
+            "selected": 3,
+            "correct_index": 1,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "7": -1,
+          "8": {
+            "selected": 1,
+            "correct_index": 1,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "9": {
+            "selected": 1,
+            "correct_index": 3,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "10": {
+            "selected": 2,
+            "correct_index": 1,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "11": -1,
+          "12": -1,
+          "13": -1,
+          "14": -1,
+          "15": -1,
+          "16": -1,
+          "17": -1,
+          "18": -1,
+          "19": {
+            "selected": 3,
+            "correct_index": 1,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "20": {
+            "selected": 0,
+            "correct_index": 0,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "21": -1,
+          "22": -1,
+          "23": -1,
+          "24": -1,
+          "25": -1,
+          "26": -1,
+          "27": {
+            "selected": 2,
+            "correct_index": 0,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "28": {
+            "selected": 2,
+            "correct_index": 2,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "29": {
+            "selected": 0,
+            "correct_index": 1,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "30": {
+            "selected": 1,
+            "correct_index": 1,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "31": {
+            "selected": 2,
+            "correct_index": 1,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "32": {
+            "selected": 3,
+            "correct_index": 0,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "33": -1,
+          "34": -1,
+          "35": -1,
+          "36": -1,
+          "37": -1,
+          "38": -1,
+          "39": -1,
+          "40": -1,
+          "41": -1,
+          "42": -1,
+          "43": -1,
+          "44": -1,
+          "45": -1,
+          "46": -1,
+          "47": -1,
+          "48": -1,
+          "49": -1
+        }
+      },
+      {
+        "test_type": "python",
+        "level": "basic",
+        "score": 2,
+        "total_questions": 50,
+        "percentage": 4.0,
+        "time_taken": 14,
+        "timestamp": "2025-10-19T13:04:35.963168Z",
+        "answers": {
+          "0": {
+            "selected": 1,
+            "correct_index": 1,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "1": {
+            "selected": 0,
+            "correct_index": 0,
+            "correct": true,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "2": -1,
+          "3": -1,
+          "4": -1,
+          "5": -1,
+          "6": -1,
+          "7": -1,
+          "8": -1,
+          "9": -1,
+          "10": -1,
+          "11": -1,
+          "12": -1,
+          "13": -1,
+          "14": -1,
+          "15": -1,
+          "16": -1,
+          "17": -1,
+          "18": -1,
+          "19": -1,
+          "20": -1,
+          "21": -1,
+          "22": -1,
+          "23": -1,
+          "24": -1,
+          "25": -1,
+          "26": -1,
+          "27": -1,
+          "28": -1,
+          "29": -1,
+          "30": -1,
+          "31": -1,
+          "32": -1,
+          "33": -1,
+          "34": -1,
+          "35": -1,
+          "36": -1,
+          "37": -1,
+          "38": -1,
+          "39": -1,
+          "40": -1,
+          "41": -1,
+          "42": -1,
+          "43": -1,
+          "44": -1,
+          "45": -1,
+          "46": -1,
+          "47": -1,
+          "48": -1,
+          "49": -1
+        }
+      },
+      {
+        "test_type": "java",
+        "level": "basic",
+        "score": 0,
+        "total_questions": 50,
+        "percentage": 0.0,
+        "time_taken": 19,
+        "timestamp": "2025-10-19T12:12:30.806703Z",
+        "answers": {
+          "0": -1,
+          "1": -1,
+          "2": -1,
+          "3": -1,
+          "4": {
+            "selected": 3,
+            "correct_index": 1,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "5": {
+            "selected": 0,
+            "correct_index": 3,
+            "correct": false,
+            "category": "General",
+            "difficulty": "basic"
+          },
+          "6": -1,
+          "7": -1,
+          "8": -1,
+          "9": -1,
+          "10": -1,
+          "11": -1,
+          "12": -1,
+          "13": -1,
+          "14": -1,
+          "15": -1,
+          "16": -1,
+          "17": -1,
+          "18": -1,
+          "19": -1,
+          "20": -1,
+          "21": -1,
+          "22": -1,
+          "23": -1,
+          "24": -1,
+          "25": -1,
+          "26": -1,
+          "27": -1,
+          "28": -1,
+          "29": -1,
+          "30": -1,
+          "31": -1,
+          "32": -1,
+          "33": -1,
+          "34": -1,
+          "35": -1,
+          "36": -1,
+          "37": -1,
+          "38": -1,
+          "39": -1,
+          "40": -1,
+          "41": -1,
+          "42": -1,
+          "43": -1,
+          "44": -1,
+          "45": -1,
+          "46": -1,
+          "47": -1,
+          "48": -1,
+          "49": -1
+        }
+      }
+    ]
+  },
+  "000002": {
+    "username": "testuser123",
+    "email": "test@example.com",
+    "password": "$2b$12$AlGQFvHFHxXH7xUIjAFS/.iUADE1e9TYnPX47AjYH3hHH515dMadq",
+    "fullname": "Test User",
+    "created_at": "2025-10-19T17:39:55.692108",
+    "last_login": "2025-10-19T17:40:55.578722",
+    "test_progress": {
+      "java": {
+        "basic": false,
+        "intermediate": false,
+        "advanced": false
+      },
+      "python": {
+        "basic": false,
+        "intermediate": false,
+        "advanced": false
+      },
+      "cpp": {
+        "basic": false,
+        "intermediate": false,
+        "advanced": false
+      }
+    },
+    "total_tests": 0,
+    "total_score": 0,
+    "attempts": []
+  },
+  "000003": {
+    "username": "testuser_1760954829",
+    "email": "testuser_1760954829@example.com",
+    "password": "$2b$12$5.Ntz8M9iIg15c3FZzW59ONGrvLxiN.JHz./RHdEc7D6dXJvThcru",
+    "fullname": "Test User",
+    "created_at": "2025-10-20T15:37:09.437265",
+    "last_login": "2025-10-20T15:37:09.752492",
+    "test_progress": {
+      "java": {
+        "basic": false,
+        "intermediate": false,
+        "advanced": false
+      },
+      "python": {
+        "basic": false,
+        "intermediate": false,
+        "advanced": false
+      },
+      "cpp": {
+        "basic": false,
+        "intermediate": false,
+        "advanced": false
+      }
+    },
+    "total_tests": 0,
+    "total_score": 0,
+    "attempts": []
+  },
+  "000004": {
+    "username": "testuser_1760955010",
+    "email": "testuser_1760955010@example.com",
+    "password": "$2b$12$ABbKwrK36Y9M15L5zZbnd.GOGEIAs1Ae7UpG0dHF/nfig0uUSm3.q",
+    "fullname": "Test User",
+    "created_at": "2025-10-20T15:40:10.950700",
+    "last_login": "2025-10-20T15:40:11.227745",
+    "test_progress": {
+      "java": {
+        "basic": false,
+        "intermediate": false,
+        "advanced": false
+      },
+      "python": {
+        "basic": false,
+        "intermediate": false,
+        "advanced": false
+      },
+      "cpp": {
+        "basic": false,
+        "intermediate": false,
+        "advanced": false
+      }
+    },
+    "total_tests": 0,
+    "total_score": 0,
+    "attempts": []
+  },
+  "000005": {
+    "username": "browsertest_1760955090",
+    "email": "browsertest_1760955090@test.com",
+    "password": "$2b$12$3WmxbPCY7HePYL4n7kqZ9ObishpW0fUKmg6PWZCWDABEOVPWQLsu2",
+    "fullname": "Browser Test User",
+    "created_at": "2025-10-20T15:41:30.541377",
+    "last_login": "2025-10-20T15:41:30.869479",
+    "test_progress": {
+      "java": {
+        "basic": false,
+        "intermediate": false,
+        "advanced": false
+      },
+      "python": {
+        "basic": false,
+        "intermediate": false,
+        "advanced": false
+      },
+      "cpp": {
+        "basic": false,
+        "intermediate": false,
+        "advanced": false
+      }
+    },
+    "total_tests": 0,
+    "total_score": 0,
+    "attempts": []
+  }
+}
